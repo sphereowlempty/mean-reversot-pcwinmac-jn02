@@ -1,4 +1,4 @@
-# 
+# Ultime mean reversion trading bot scripts for Mac OS | Élite mean reversion trading bot scripts for PC Windows. Featuring stratégie de retour à la moyenne and analyse de la dynamique — optimized for maximum performance.
 
 
 
